@@ -45,7 +45,7 @@ export default function LandingPage() {
       <HeroCentered
       background={{
         variant: "gradient-bars"}}
-      title="Especialistas em Limpeza e Higienização de Estofados no DF"
+      title="Dê uma Nova Vida aos Seus Estofados com Higienização Profissional no DF"
       description="Deixe seu estofado novo de novo. Lavagem a seco com higienização profunda inclusa: eliminamos ácaros, fungos e bactérias. ⭐⭐⭐⭐⭐ 4,9/5 Avaliações no Google"
       avatars={[
         { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B4kxReBkuxmJptbtafentf0ZJN/uploaded-1775596094412-sqbbusl7.jpg", alt: "Company Logo" },
