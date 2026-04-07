@@ -85,17 +85,35 @@ export default function LandingPage() {
   </div>
 
   <div id="testimonials" data-section="testimonials">
-      <TestimonialCardFifteen
-      useInvertedBackground={false}
-      testimonial="O serviço foi impecável! Sofá ficou como novo, cheiroso e sem manchas. Profissionalismo exemplar do início ao fim."
-      rating={5}
-      author="Míriam Andrade & Família"
-      avatars={[
-        { src: "http://img.b2bpic.net/free-photo/beautiful-smiling-young-woman-cleaning-house-singing_23-2147916473.jpg", alt: "Client 1" },
-      ]}
-      ratingAnimation="slide-up"
-      avatarsAnimation="slide-up"
-    />
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <TestimonialCardFifteen
+          useInvertedBackground={false}
+          testimonial="O serviço foi impecável! Sofá ficou como novo, cheiroso e sem manchas. Profissionalismo exemplar do início ao fim."
+          rating={5}
+          author="Míriam Andrade"
+          avatars={[{ src: "http://img.b2bpic.net/free-photo/portrait-young-brunette-woman-sitting-with-coffee-using-smartphone-cafe-chatting_1258-199048.jpg", alt: "Client 1" }]}
+          ratingAnimation="slide-up"
+          avatarsAnimation="slide-up"
+        />
+        <TestimonialCardFifteen
+          useInvertedBackground={false}
+          testimonial="Atendimento pontual e extremamente cuidadoso. Recomendo fortemente para quem busca qualidade no DF!"
+          rating={5}
+          author="Ricardo Santos"
+          avatars={[{ src: "http://img.b2bpic.net/free-photo/closeup-charming-delighted-cute-female-customer-give-positive-feedback-show-thumbsup-like-gesture-smiling-broadly-agree-recommend-perfect-product-skincare-standing-satisfied-orange-background_1258-308855.jpg", alt: "Client 2" }]}
+          ratingAnimation="slide-up"
+          avatarsAnimation="slide-up"
+        />
+        <TestimonialCardFifteen
+          useInvertedBackground={false}
+          testimonial="Meus bancos automotivos ficaram impecáveis. Profissional muito atencioso e o resultado é surpreendente."
+          rating={5}
+          author="Ana Souza"
+          avatars={[{ src: "http://img.b2bpic.net/free-photo/portrait-modern-woman-home_23-2148115589.jpg", alt: "Client 3" }]}
+          ratingAnimation="slide-up"
+          avatarsAnimation="slide-up"
+        />
+      </div>
   </div>
 
   <div id="about" data-section="about">
