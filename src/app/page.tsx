@@ -87,9 +87,9 @@ export default function LandingPage() {
   <div id="testimonials" data-section="testimonials">
       <TestimonialCardFifteen
       useInvertedBackground={false}
-      testimonial="O melhor de Brasília, sem dúvidas. Confio no Damião há mais de 15 anos. Indico e assino embaixo."
+      testimonial="O serviço foi impecável! Sofá ficou como novo, cheiroso e sem manchas. Profissionalismo exemplar do início ao fim."
       rating={5}
-      author="Míriam Andrade"
+      author="Míriam Andrade & Família"
       avatars={[
         { src: "http://img.b2bpic.net/free-photo/beautiful-smiling-young-woman-cleaning-house-singing_23-2147916473.jpg", alt: "Client 1" },
       ]}
