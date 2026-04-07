@@ -48,11 +48,7 @@ export default function LandingPage() {
       title="Especialistas em Limpeza e Higienização de Estofados no DF"
       description="Deixe seu estofado novo de novo. Lavagem a seco com higienização profunda inclusa: eliminamos ácaros, fungos e bactérias. ⭐⭐⭐⭐⭐ 4,9/5 Avaliações no Google"
       avatars={[
-        { src: "http://img.b2bpic.net/free-photo/man-doing-professional-home-cleaning-service_23-2150359019.jpg", alt: "Client 1" },
-        { src: "http://img.b2bpic.net/free-photo/pillow-sofa_74190-444.jpg", alt: "Client 2" },
-        { src: "http://img.b2bpic.net/free-photo/comfortable-leather-seats-add-elegance-driving-generated-by-ai_188544-27222.jpg", alt: "Client 3" },
-        { src: "http://img.b2bpic.net/free-photo/white-pillow-bed_74190-6234.jpg", alt: "Client 4" },
-        { src: "http://img.b2bpic.net/free-photo/closeup-vacuum-cleaner-living-room_181624-51417.jpg", alt: "Client 5" },
+        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B4kxReBkuxmJptbtafentf0ZJN/uploaded-1775596094412-sqbbusl7.jpg", alt: "Company Logo" },
       ]}
       buttons={[
         { text: "Solicitar Orçamento no WhatsApp", href: "https://wa.me/5561982406011" },
@@ -150,6 +146,7 @@ export default function LandingPage() {
   <div id="footer" data-section="footer">
       <FooterLogoReveal
       logoText="Belo Estética"
+      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B4kxReBkuxmJptbtafentf0ZJN/uploaded-1775596094412-sqbbusl7.jpg"
       leftLink={{ text: "Termos de Serviço", href: "#" }}
       rightLink={{ text: "© 2024 Belo Estética", href: "#" }}
     />
